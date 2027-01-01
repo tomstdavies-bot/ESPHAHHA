@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "dev.playerfinder.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "client": ["MinecraftClientMixin", "EntityMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
