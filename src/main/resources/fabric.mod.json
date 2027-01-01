@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "playerfinder",
+  "version": "1.0.0",
+  "name": "Player Finder",
+  "description": "Find and highlight players anywhere in your single-player world.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.playerfinder.PlayerFinder"],
+    "modmenu": ["dev.playerfinder.ModMenuHook"]
+  },
+  "mixins": ["playerfinder.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
